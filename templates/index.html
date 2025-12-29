@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Crop Disease Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌱 AI Crop Disease Prediction</h1>
+    <p class="subtitle">
+        Upload a leaf image to detect crop disease and get recommendations
+    </p>
+
+    <!-- Upload Form -->
+    <form method="POST" enctype="multipart/form-data">
+        <label class="file-label">
+            Choose Leaf Image
+            <input type="file" name="image" accept="image/*" required>
+        </label>
+        <button type="submit">Predict Disease</button>
+    </form>
+
+    <!-- Result Section -->
+    {% if disease %}
+    <div class="result-box">
+        <h2>Prediction Result</h2>
+
+        <p class="disease">
+            <strong>Disease:</strong> {{ disease }}
+        </p>
+
+        <p class="confidence">
+            <strong>Confidence:</strong> {{ confidence }}%
+        </p>
+
+        <p class="recommendation">
+            <strong>Recommendation:</strong><br>
+            {{ remedy }}
+        </p>
+    </div>
+    {% endif %}
+
+    <footer>
+        AI-Driven Crop Disease Prediction & Management System
+    </footer>
+</div>
+
+</body>
+</html>

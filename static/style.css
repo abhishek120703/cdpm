@@ -1,0 +1,159 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body Styling */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4CAF50, #2E8B57);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Main Container */
+.container {
+    background: #ffffff;
+    max-width: 500px;
+    width: 100%;
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Heading */
+.container h1 {
+    color: #2E7D32;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Upload Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* File Input */
+.file-label {
+    border: 2px dashed #4CAF50;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #2E7D32;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.file-label:hover {
+    background: #E8F5E9;
+}
+
+.file-label input {
+    display: none;
+}
+
+/* Button */
+button {
+    background: #4CAF50;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #388E3C;
+}
+
+/* Result Box */
+.result-box {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 12px;
+    background: #F1F8E9;
+    border-left: 6px solid #4CAF50;
+    text-align: left;
+}
+
+/* Result Heading */
+.result-box h2 {
+    text-align: center;
+    color: #2E7D32;
+    margin-bottom: 15px;
+}
+
+/* Result Text */
+.result-box p {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+.disease strong,
+.confidence strong,
+.recommendation strong {
+    color: #1B5E20;
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #777;
+}
+
+/* ===========================
+   Responsive Design
+=========================== */
+
+/* Tablets */
+@media (max-width: 768px) {
+    .container {
+        padding: 25px 20px;
+    }
+
+    .container h1 {
+        font-size: 24px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 15px;
+    }
+
+    .container h1 {
+        font-size: 22px;
+    }
+
+    button {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    .result-box {
+        padding: 15px;
+    }
+}
